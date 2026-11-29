@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Hidden Mile: Road Trip Stops — Cloudeation Technologies</title>
+  <meta name="description" content="Hidden Mile tells you, out loud, about waterfalls, viewpoints, parks and history coming up on your drive, hands-free. On Android now; iPhone coming soon." />
+  <link rel="icon" href="img/icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="img/icon.png" />
+  <meta property="og:title" content="Hidden Mile: Road Trip Stops" />
+  <meta property="og:description" content="Every mile has a story. Waterfalls, viewpoints, parks and history announced on your drive, hands-free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cloudeation.net/hiddenmile/" />
+  <meta property="og:image" content="https://cloudeation.net/hiddenmile/img/hiddenmile-share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://cloudeation.net/hiddenmile/img/hiddenmile-share.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <style>
+    :root { --hm: #2E7D52; --hm-deep: #1F5C3B; --hm-50: #eef6f0; --hm-sun: #D9702E; }
+    .hm-hero { display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+    .hm-hero__text { flex:1 1 420px; }
+    .hm-hero__icon { width:96px; height:96px; border-radius:22px; border:1px solid rgba(255,255,255,.2); margin-bottom:18px; }
+    .hm-hero .kicker { color:#a7d7b5; font-weight:700; margin:0 0 10px; }
+    .hm-hero h1 { margin:0 0 12px; }
+    .hm-hero p.lead { margin:0; color:#cbd5e1; max-width:560px; font-size:18px; }
+    .hm-hero__shots { flex:1 1 380px; display:flex; justify-content:center; gap:16px; }
+    .hm-hero__shots img { width:46%; max-width:230px; border-radius:22px; border:6px solid #141816; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+    .hm-hero__shots img:last-child { transform:translateY(28px) rotate(2deg); }
+    .hm-hero__shots img:first-child { transform:rotate(-2deg); }
+    .hm-get { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .hm-btn { display:inline-flex; align-items:center; gap:10px; padding:13px 22px; border-radius:12px; font-weight:700; font-size:16px; text-decoration:none; border:2px solid transparent; }
+    .hm-btn svg { width:22px; height:22px; flex-shrink:0; }
+    .hm-btn--play { background:#fff; color:#111; }
+    .hm-btn--play:hover { background:#f1f5f9; }
+    .hm-btn--ios { background:transparent; color:#e2e8f0; border-color:rgba(226,232,240,.45); }
+    .hm-btn--ios.is-soon { cursor:default; opacity:.85; }
+    .hm-btn small { display:block; font-size:11px; font-weight:600; opacity:.75; letter-spacing:.02em; }
+    .hm-note { margin-top:14px; font-size:13.5px; color:#94a3b8; }
+    .feat-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:22px; }
+    .feat { border:1px solid var(--line); border-radius:14px; padding:24px; background:#fff; box-shadow:var(--shadow-sm); }
+    .feat .k { display:inline-block; font-size:11px; letter-spacing:.07em; text-transform:uppercase; font-weight:700; color:var(--hm); background:var(--hm-50); padding:4px 10px; border-radius:6px; margin-bottom:12px; }
+    .feat h3 { font-size:17px; margin:0 0 7px; }
+    .feat p { margin:0; font-size:14.5px; color:var(--muted); }
+    .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:20px; }
+    .shots figure { margin:0; text-align:center; }
+    .shots img { width:100%; max-width:240px; border-radius:18px; border:5px solid #141816; box-shadow:var(--shadow-sm); }
+    .shots figcaption { margin-top:10px; font-size:14px; color:var(--muted); font-weight:600; }
+    .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; counter-reset:s; }
+    .steps div { position:relative; padding:26px 22px 22px; border:1px solid var(--line); border-radius:14px; background:var(--bg-soft); }
+    .steps div::before { counter-increment:s; content:counter(s); position:absolute; top:-16px; left:22px; width:34px; height:34px; background:var(--hm); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; }
+    .steps h3 { margin:8px 0 6px; font-size:16px; }
+    .steps p { margin:0; font-size:14.5px; color:var(--muted); }
+    .hm-cta { text-align:center; background:linear-gradient(135deg,#1F5C3B,#2E7D52); border-radius:20px; padding:48px 28px; color:#fff; }
+    .hm-cta h2 { color:#fff; margin:0 0 10px; }
+    .hm-cta p { margin:0 0 22px; color:#dcefe2; font-size:17px; }
+    .hm-cta .hm-get { justify-content:center; }
+    .hm-credits { font-size:13px; color:var(--muted); margin-top:18px; }
+    .hm-credits a { color:var(--muted); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" data-open="false">
+        <a class="nav__logo" href="../index.html" aria-label="Cloudeation Technologies home">
+          <img src="../assets/img/logo.png" alt="Cloudeation Technologies" />
+        </a>
+        <ul class="nav__links">
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#why">Why Us</a></li>
+          <li><a href="../products/">Products</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--primary" href="#get">Get Hidden Mile</a>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="crumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="../products/">Products</a> &nbsp;/&nbsp; Hidden Mile</p>
+      <div class="hm-hero">
+        <div class="hm-hero__text">
+          <img class="hm-hero__icon" src="img/icon.png" alt="Hidden Mile app icon" />
+          <p class="kicker">Road trip companion</p>
+          <h1>Every mile has a story.</h1>
+          <p class="lead">Hidden Mile tells you, out loud, about waterfalls, viewpoints, parks, history and local finds coming up on your drive &mdash; so you don&rsquo;t drive past the place you&rsquo;d have loved to see.</p>
+          <div class="hm-get" id="get">
+            <a class="hm-btn hm-btn--play" data-store="play" href="https://play.google.com/store/apps/details?id=com.rangesh.hiddenmile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.3 13.5 12l-9.9 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17 8.6-3.5 3.4 3.5 3.4 3.9-2.2c.8-.5.8-1.7 0-2.2z"/><path fill="#4285F4" d="M13.5 12 3.6 21.7c.3.2.8.2 1.2 0L17 15.4z"/><path fill="#EA4335" d="M4.8 2.3c-.4-.2-.9-.2-1.2 0L13.5 12 17 8.6z"/></svg>
+              <span><small>GET IT ON</small>Google Play</span>
+            </a>
+            <a class="hm-btn hm-btn--ios is-soon" data-store="ios" href="#ios" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+              <span><small class="ios-label">COMING SOON TO THE</small>App Store</span>
+            </a>
+          </div>
+          <p class="hm-note" id="hmNote">Available in the United States and India.</p>
+        </div>
+        <div class="hm-hero__shots">
+          <img src="img/1-dashboard.jpg" alt="Hidden Mile home screen with a featured discovery" />
+          <img src="img/2-place.jpg" alt="A place page with photo, directions and Listen" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">What it does</span>
+        <h2 style="text-transform:none;">Discover what&rsquo;s ahead, hands-free</h2>
+        <p>Start a drive and keep your eyes on the road. Hidden Mile speaks up when something worth a stop is coming.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat reveal"><span class="k">Discover</span><h3>Over 40 kinds of places</h3><p>Waterfalls, scenic viewpoints, national and state parks, forests, caves, covered bridges, historic landmarks, museums, farmers markets and more.</p></div>
+        <div class="feat reveal"><span class="k">Smart picks</span><h3>The good stuff, not just the nearest</h3><p>Only places ahead of you and close to your road. A discovery score weighs your interests, how notable a place is, the detour, opening hours and daylight.</p></div>
+        <div class="feat reveal"><span class="k">Hands-free</span><h3>Spoken alerts</h3><p>Short announcements over your music, through Bluetooth or your car&rsquo;s audio. Quiet during phone calls, with quiet hours and mute.</p></div>
+        <div class="feat reveal"><span class="k">One tap</span><h3>Go, Save or Visited</h3><p>Buttons right on the drive notification. Go opens directions in your maps app; Save keeps it for later.</p></div>
+        <div class="feat reveal"><span class="k">Explore</span><h3>Browse any time</h3><p>Nearby places on a list or a map, with photos and descriptions from Wikipedia and Wikimedia Commons. &ldquo;Listen&rdquo; reads a place&rsquo;s story aloud.</p></div>
+        <div class="feat reveal"><span class="k">Memories</span><h3>Your places and trips</h3><p>Keep track of where you&rsquo;ve been and what you saved, with trip history for each drive.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft section--teal-top">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">A look inside</span>
+        <h2 style="text-transform:none;">Screens</h2>
+      </div>
+      <div class="shots">
+        <figure class="reveal"><img src="img/1-dashboard.jpg" alt="Home screen" loading="lazy" /><figcaption>Home</figcaption></figure>
+        <figure class="reveal"><img src="img/2-place.jpg" alt="Place page" loading="lazy" /><figcaption>Place details</figcaption></figure>
+        <figure class="reveal"><img src="img/3-explore.jpg" alt="Explore list" loading="lazy" /><figcaption>Explore</figcaption></figure>
+        <figure class="reveal"><img src="img/4-map.jpg" alt="Map of places" loading="lazy" /><figcaption>Map</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">How it works</span>
+        <h2 style="text-transform:none;">Three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="reveal"><h3>Pick what you enjoy</h3><p>Nature, history, local finds, family stops &mdash; choose the kinds of places you&rsquo;d pull over for.</p></div>
+        <div class="reveal"><h3>Start Exploring</h3><p>Tap Start Exploring when you set off. Hidden Mile follows the road with the screen off.</p></div>
+        <div class="reveal"><h3>Hear what&rsquo;s ahead</h3><p>When something worth a stop is coming up, you hear it &mdash; then tap Go, Save or Visited.</p></div>
+      </div>
+      <p class="hm-credits">Hidden Mile works alongside your navigation app and doesn&rsquo;t give turn-by-turn directions. Always obey traffic laws and only stop where it&rsquo;s safe and legal. Place data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; descriptions and photos from Wikipedia and Wikimedia Commons. <a href="https://konareddy.github.io/hiddenmile-site/privacy.html">Privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section--slate">
+    <div class="container">
+      <div class="hm-cta reveal">
+        <h2>Take it on your next drive</h2>
+        <p>Free on Android. iPhone coming soon.</p>
+        <div class="hm-get">
+          <a class="hm-btn hm-btn--play" data-store="play" href="https://play.google.com/store/apps/details?id=com.rangesh.hiddenmile"><span><small>GET IT ON</small>Google Play</span></a>
+          <a class="hm-btn hm-btn--ios is-soon" data-store="ios" href="#ios" aria-disabled="true"><span><small class="ios-label">COMING SOON TO THE</small>App Store</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="flogo" src="../assets/img/logo.png" alt="Cloudeation Technologies" />
+          <p>Transforming enterprises through intelligent cloud solutions, AI integration and data-driven insights. Your trusted partner for Salesforce, Azure and advanced analytics.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="../index.html#why">Why Us</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="../products/">All products</a></li>
+            <li><a href="../data-rover/">Data Rover</a></li>
+            <li><a href="./">Hidden Mile</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="mailto:kona@cloudeation.net?subject=Hidden%20Mile">kona@cloudeation.net</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        &copy; <span id="year">2026</span> Cloudeation Technologies. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // One link for everyone: the right store for each phone.
+    // When the iPhone app is approved, set IOS_LIVE = true.
+    (function () {
+      var IOS_LIVE = false;
+      var IOS_URL = 'https://apps.apple.com/app/id6840339325';
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/.test(ua);
+      var note = document.getElementById('hmNote');
+      document.querySelectorAll('[data-store="ios"]').forEach(function (a) {
+        if (IOS_LIVE) {
+          a.href = IOS_URL; a.classList.remove('is-soon'); a.removeAttribute('aria-disabled');
+          var l = a.querySelector('.ios-label'); if (l) l.textContent = 'DOWNLOAD ON THE';
+        } else {
+          a.addEventListener('click', function (e) { e.preventDefault(); if (note) note.textContent = 'Hidden Mile for iPhone is with Apple for review. Check back soon!'; });
+        }
+      });
+      // Put the visitor's store first.
+      if (isIOS) {
+        document.querySelectorAll('.hm-get').forEach(function (g) { var i = g.querySelector('[data-store="ios"]'); if (i) g.insertBefore(i, g.firstChild); });
+        if (!IOS_LIVE && note) note.textContent = 'On iPhone? Hidden Mile is with Apple for review — check back soon. Available on Android now.';
+      } else if (isAndroid && note) {
+        note.textContent = 'Tap Google Play to install. Available in the United States and India.';
+      }
+    })();
+  </script>
+</body>
+</html>
