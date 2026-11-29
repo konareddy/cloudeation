@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>ChaiKorner | Local, spontaneous hangouts — Cloudeation Technologies</title>
+  <meta name="description" content="ChaiKorner is a small mobile app for meeting people nearby and actually doing things together — a chai run, a pickup game, a walk, a movie. Say when you're free, see what's happening around you, and start or join something close by." />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="ChaiKorner — Local, spontaneous hangouts" />
+  <meta property="og:description" content="Say when you're free, see what's happening nearby, and meet up with people close by." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cloudeation.net/chaikorner/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <style>
+    :root { --ck: #15803d; --ck-600: #16a34a; --ck-50: #f0fdf4; --ck-100: #dcfce7; }
+    .ck-hero { display:flex; align-items:center; gap:32px; flex-wrap:wrap; }
+    .ck-hero img { width:110px; height:110px; border-radius:24px; border:1px solid rgba(255,255,255,.18); flex-shrink:0; }
+    .ck-hero .kicker { color:#86efac; font-weight:700; margin:0 0 10px; }
+    .ck-hero h1 { margin:0 0 12px; }
+    .ck-hero p { margin:0; color:#cbd5e1; max-width:620px; font-size:18px; }
+    .ck-beta { display:inline-block; margin-top:16px; font-size:12.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#bbf7d0; border:1px solid rgba(187,247,208,.4); padding:5px 12px; border-radius:999px; }
+    .feat-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:22px; }
+    .feat { border:1px solid var(--line); border-radius:14px; padding:24px; background:#fff; box-shadow:var(--shadow-sm); }
+    .feat .k { display:inline-block; font-size:11px; letter-spacing:.07em; text-transform:uppercase; font-weight:700; color:var(--ck); background:var(--ck-50); padding:4px 10px; border-radius:6px; margin-bottom:12px; }
+    .feat h3 { font-size:17px; margin:0 0 7px; }
+    .feat p { margin:0; font-size:14.5px; color:var(--muted); }
+    .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; counter-reset:s; }
+    .steps div { position:relative; padding:26px 22px 22px; border:1px solid var(--line); border-radius:14px; background:var(--bg-soft); }
+    .steps div::before { counter-increment:s; content:counter(s); position:absolute; top:-16px; left:22px; width:34px; height:34px; background:var(--ck-600); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; }
+    .steps h3 { margin:8px 0 6px; font-size:16px; }
+    .steps p { margin:0; font-size:14.5px; color:var(--muted); }
+    .who { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; }
+    .who div { padding:20px 22px; border-left:3px solid var(--ck-600); background:var(--ck-50); border-radius:0 10px 10px 0; }
+    .who strong { display:block; margin-bottom:5px; color:var(--ink); }
+    .who p { margin:0; font-size:14.5px; color:var(--muted); }
+    .ck-privacy { list-style:none; margin:0; padding:0; display:grid; gap:14px; }
+    .ck-privacy li { padding-left:30px; position:relative; font-size:15.5px; color:var(--body); }
+    .ck-privacy li::before { content:"\2713"; position:absolute; left:0; top:0; color:var(--ck-600); font-weight:800; }
+    .ck-cta { text-align:center; background:linear-gradient(135deg,#14532d,#16a34a); border-radius:20px; padding:48px 28px; color:#fff; }
+    .ck-cta h2 { color:#fff; margin:0 0 10px; }
+    .ck-cta p { margin:0 0 24px; color:#dcfce7; font-size:17px; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" data-open="false">
+        <a class="nav__logo" href="../index.html" aria-label="Cloudeation Technologies home">
+          <img src="../assets/img/logo.png" alt="Cloudeation Technologies" />
+        </a>
+        <ul class="nav__links">
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#why">Why Us</a></li>
+          <li><a href="../products/">Products</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--primary" href="../index.html#contact">Schedule a Consultation</a>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="crumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="../products/">Products</a> &nbsp;/&nbsp; ChaiKorner</p>
+      <div class="ck-hero">
+        <img src="../assets/img/chaikorner-logo.png" alt="ChaiKorner logo" />
+        <div>
+          <p class="kicker">Meet people nearby and actually do things together</p>
+          <h1>ChaiKorner</h1>
+          <p>ChaiKorner is a small app for spontaneous, local hangouts &mdash; a chai run, a pickup game, a walk, a movie. You say when you&rsquo;re free, you see what&rsquo;s happening around you, and you start or join something with people close by. No feeds to scroll, no follower counts &mdash; just &ldquo;I&rsquo;ve got two hours, who&rsquo;s around?&rdquo;</p>
+          <span class="ck-beta">iOS &middot; Private beta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">What&rsquo;s inside</span>
+        <h2 style="text-transform:none;">Four tabs, one idea</h2>
+        <p>Everything in ChaiKorner points at getting a small group of nearby people into the same place at the same time.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat reveal"><span class="k">I&rsquo;m Free</span><h3>Tell people you&rsquo;re around</h3><p>Pick a window &mdash; 30 minutes, a few hours, tonight, the weekend &mdash; set how far you&rsquo;ll travel (2&ndash;20 miles), and optionally say what you&rsquo;re up for. Nearby hosts can then invite you straight into what they&rsquo;re starting.</p></div>
+        <div class="feat reveal"><span class="k">Discover</span><h3>See what&rsquo;s happening near you</h3><p>Every activity people are hosting around you, filtered by when (now, today, weekend&hellip;), how far (2&ndash;20 miles from your approximate area), and what &mdash; cricket, basketball, chai, food, hiking, games and more.</p></div>
+        <div class="feat reveal"><span class="k">Host</span><h3>Start something in a few taps</h3><p>Title, category, time, and a real venue &mdash; a caf&eacute;, a court, a park. Invite friends directly, invite nearby people whose free window covers your start time, or send a text link.</p></div>
+        <div class="feat reveal"><span class="k">Chats</span><h3>A group chat per activity</h3><p>Everyone who&rsquo;s going gets a shared chat, with push notifications so nobody misses the &ldquo;running 10 late&rdquo; or &ldquo;moved to the other court.&rdquo;</p></div>
+        <div class="feat reveal"><span class="k">Profile</span><h3>You, and the people you&rsquo;ve met</h3><p>Photo, short bio, and real Joined / Hosted / Friends counts. After an activity together you can send a friend request &mdash; then inviting them next time is one tap.</p></div>
+        <div class="feat reveal"><span class="k">Interests</span><h3>Matched to what you&rsquo;re into</h3><p>Your interests help surface the right hosts and pre-fill the &ldquo;what are you up for&rdquo; step when you set yourself free.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft section--teal-top">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">How it works</span>
+        <h2 style="text-transform:none;">From free to meeting up</h2>
+      </div>
+      <div class="steps">
+        <div class="reveal"><h3>Set yourself free</h3><p>Choose a time window and a distance. You show up to nearby hosts as &ldquo;free right now.&rdquo;</p></div>
+        <div class="reveal"><h3>Discover or host</h3><p>Join an activity someone nearby is running, or start your own with a real venue and invite people close by.</p></div>
+        <div class="reveal"><h3>Meet up</h3><p>Your plans land in &ldquo;Coming up,&rdquo; each with a group chat and a one-tap jump into it. Then you actually go.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">Good to know</span>
+        <h2 style="text-transform:none;">Privacy, in plain terms</h2>
+      </div>
+      <ul class="ck-privacy reveal">
+        <li>Location is a coarse area only &mdash; roughly a kilometre, or an area name you type. Your exact or live location is never collected or shared.</li>
+        <li>No contacts upload. No cross-app tracking. No ads, no third-party analytics.</li>
+        <li>Other people in your activities see your name, photo, bio and interests.</li>
+        <li>You can permanently delete your account and everything in it from Profile &rarr; Delete account.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:left;margin-left:0;">
+        <span class="eyebrow">Getting on the beta</span>
+        <h2 style="text-transform:none;">Try it on your iPhone</h2>
+      </div>
+      <div class="steps">
+        <div class="reveal"><h3>Install TestFlight</h3><p>Free, from Apple, on your iPhone.</p></div>
+        <div class="reveal"><h3>Open the invite link</h3><p>The link we send you opens straight in TestFlight &mdash; tap Install, then open ChaiKorner.</p></div>
+        <div class="reveal"><h3>Sign in and set up</h3><p>Sign in with Apple, Google, or your phone number, pick a few interests, confirm your area, and you&rsquo;re in.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--slate">
+    <div class="container">
+      <div class="ck-cta reveal">
+        <h2>Want a beta invite?</h2>
+        <p>ChaiKorner is in a private iOS beta. Email us and we&rsquo;ll send you a TestFlight link.</p>
+        <a class="btn btn--outline" href="mailto:kona@cloudeation.net?subject=ChaiKorner%20beta%20invite">Request an invite</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="flogo" src="../assets/img/logo.png" alt="Cloudeation Technologies" />
+          <p>Transforming enterprises through intelligent cloud solutions, AI integration and data-driven insights. Your trusted partner for Salesforce, Azure and advanced analytics.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="../index.html#why">Why Us</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="../products/">All products</a></li>
+            <li><a href="../data-rover/">Data Rover</a></li>
+            <li><a href="./">ChaiKorner</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="mailto:Hr@cloudeation.net">Hr@cloudeation.net</a></li>
+            <li><a href="tel:+19728783496">+1 (972) 878-3496</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        &copy; <span id="year">2026</span> Cloudeation Technologies. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
