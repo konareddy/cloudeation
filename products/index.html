@@ -5,16 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <script>document.documentElement.classList.add('js');</script>
   <title>Products | Cloudeation Technologies</title>
-  <meta name="description" content="Software built by the Cloudeation Technologies team: EagleDesk (AI-assisted Salesforce fixes), Data Rover (Salesforce and database ETL), My Gruha (property management for iPhone and iPad), Hidden Mile (road trip discoveries) and ChaiKorner (meet nearby, do something together)." />
+  <meta name="description" content="Software built by the Cloudeation Technologies team: Salesforce and business tools (EagleDesk, Data Rover), Chrome extensions (EagleDesk for Salesforce, ClickClick) and mobile apps (My Gruha, Hidden Mile, WalkNudge, ChaiKorner)." />
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
   <meta property="og:title" content="Products — Cloudeation Technologies" />
-  <meta property="og:description" content="EagleDesk, Data Rover, My Gruha and ChaiKorner - software built by our team." />
+  <meta property="og:description" content="Salesforce tools, Chrome extensions and mobile apps built by our team." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.cloudeation.net/products/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
+  <style>
+    .cat-links { margin:22px 0 0; display:flex; flex-wrap:wrap; gap:10px; }
+    .cat-links a { color:#e2e8f0; text-decoration:none; font-weight:600; font-size:14.5px; padding:7px 14px; border:1px solid rgba(226,232,240,.35); border-radius:999px; }
+    .cat-links a:hover { background:rgba(255,255,255,.08); }
+    .soon-badge { display:inline-block; margin-left:6px; font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#9a3412; background:#ffedd5; padding:2px 8px; border-radius:999px; vertical-align:1px; }
+  </style>
 </head>
 <body>
 
@@ -46,11 +52,17 @@
       <p class="crumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; Products</p>
       <h1>Products</h1>
       <p style="margin:14px 0 0;color:#cbd5e1;max-width:620px;font-size:18px;">Software built by our team &mdash; for the Salesforce work we do every day, and for everyday life.</p>
+      <p class="cat-links"><a href="#salesforce">Salesforce &amp; business</a><a href="#extensions">Chrome extensions</a><a href="#apps">Mobile apps</a></p>
     </div>
   </section>
 
   <section class="section">
     <div class="container" style="display:grid;gap:24px">
+      <div class="section-head reveal" id="salesforce" style="text-align:left;margin:0 0 28px;max-width:none;scroll-margin-top:90px">
+        <span class="eyebrow">For Salesforce teams</span>
+        <h2 style="text-transform:none;">Salesforce &amp; business software</h2>
+        <p>Desktop tools for the Salesforce work we do every day.</p>
+      </div>
       <article class="product reveal">
         <img class="product__logo" src="../assets/img/eagledesk-logo.png" alt="EagleDesk logo" />
         <div>
@@ -76,7 +88,51 @@
         </div>
         <a class="btn btn--primary" href="../data-rover/">Learn More &rarr;</a>
       </article>
+    </div>
+  </section>
 
+  <section class="section section--soft">
+    <div class="container" style="display:grid;gap:24px">
+      <div class="section-head reveal" id="extensions" style="text-align:left;margin:0 0 28px;max-width:none;scroll-margin-top:90px">
+        <span class="eyebrow">In your browser</span>
+        <h2 style="text-transform:none;">Chrome extensions</h2>
+        <p>Free on the Chrome Web Store.</p>
+      </div>
+      <article class="product reveal">
+        <img class="product__logo" src="../assets/img/eagledesk-logo.png" alt="EagleDesk for Salesforce logo" />
+        <div>
+          <p class="kicker">Chrome extension &middot; Free</p>
+          <h3>EagleDesk for Salesforce</h3>
+          <p>Free Salesforce tools right in your browser: find records, users and Setup pages, run SOQL, import and export data, compare orgs, read debug logs and run Apex tests.</p>
+          <div class="product__tags">
+            <span>Quick Find</span><span>SOQL</span><span>Import &amp; Export</span><span>Org Compare</span><span>Debug Logs</span><span>Apex Tests</span>
+          </div>
+        </div>
+        <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/fbmlgalaefdnepheigdjnmfkleaagkfk">Add to Chrome &rarr;</a>
+      </article>
+
+      <article class="product reveal">
+        <img class="product__logo" src="../assets/img/clickclick-logo.png" alt="ClickClick logo" />
+        <div>
+          <p class="kicker">Chrome extension &middot; Testing</p>
+          <h3>ClickClick &ndash; Test Evidence Recorder</h3>
+          <p>Records your browser test steps and turns them into a test evidence document, with a screenshot, timestamp, action and the exact URL of every step. Screenshots show the page content only.</p>
+          <div class="product__tags">
+            <span>Step Recording</span><span>Screenshots per Step</span><span>Exact URLs</span><span>Evidence Document</span>
+          </div>
+        </div>
+        <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/eiponbcjgmnfopdhnpkbjnaffihepflg">Add to Chrome &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="display:grid;gap:24px">
+      <div class="section-head reveal" id="apps" style="text-align:left;margin:0 0 28px;max-width:none;scroll-margin-top:90px">
+        <span class="eyebrow">On your phone</span>
+        <h2 style="text-transform:none;">Mobile apps</h2>
+        <p>Apps for everyday life, on iPhone and Android.</p>
+      </div>
       <article class="product reveal">
         <img class="product__logo" src="../assets/img/mygruha-logo.svg" alt="My Gruha logo" />
         <div>
@@ -104,9 +160,22 @@
       </article>
 
       <article class="product reveal">
+        <img class="product__logo" src="../assets/img/walknudge-logo.png" alt="WalkNudge logo" style="border-radius:18px" />
+        <div>
+          <p class="kicker">iPhone &amp; Android &middot; Health &amp; fitness <span class="soon-badge">Coming soon</span></p>
+          <h3>WalkNudge</h3>
+          <p>Walk when the weather&rsquo;s right. WalkNudge gives every hour a Walk Score from your own comfortable temperatures and limits, nudges you when a good walking window opens, and tells you what to wear.</p>
+          <div class="product__tags">
+            <span>Walk Score</span><span>Weather-Smart Nudges</span><span>What to Wear</span><span>Step Goals</span><span>Walk with Friends</span>
+          </div>
+        </div>
+        <a class="btn btn--primary" href="https://walknudge-app.web.app/">Learn more &rarr;</a>
+      </article>
+
+      <article class="product reveal">
         <img class="product__logo" src="../assets/img/chaikorner-logo.svg" alt="ChaiKorner logo" />
         <div>
-          <p class="kicker">iPhone &middot; Coming soon</p>
+          <p class="kicker">iPhone &middot; Social <span class="soon-badge">Coming soon</span></p>
           <h3>ChaiKorner</h3>
           <p>A hyperlocal, activity-first social app. Say &ldquo;I&rsquo;m free&rdquo;, see what is happening nearby &mdash; cricket, a walk, chai, a movie &mdash; and join in, or start something and let people nearby come along.</p>
           <div class="product__tags">
@@ -143,6 +212,9 @@
             <li><a href="https://mygruha.cloudeation.net/">My Gruha</a></li>
             <li><a href="https://chaikorner.cloudeation.net/">ChaiKorner</a></li>
             <li><a href="../hiddenmile/">Hidden Mile</a></li>
+            <li><a href="https://walknudge-app.web.app/">WalkNudge</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/fbmlgalaefdnepheigdjnmfkleaagkfk">EagleDesk for Chrome</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/eiponbcjgmnfopdhnpkbjnaffihepflg">ClickClick</a></li>
           </ul>
         </div>
         <div>
