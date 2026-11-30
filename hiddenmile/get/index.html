@@ -1,20 +1,20 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Get Hidden Mile</title>
-<meta name="description" content="Hidden Mile tells you, out loud, about waterfalls, viewpoints, parks and history coming up on your drive. Get it on Android; iPhone coming soon.">
+<meta name="description" content="Hidden Mile tells you, out loud, about waterfalls, viewpoints, parks and history coming up on your drive. Free on iPhone and Android.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hidden Mile: Road Trip Stops">
 <meta property="og:description" content="Every mile has a story. Waterfalls, viewpoints, parks and history announced on your drive, hands-free.">
 <meta property="og:url" content="https://cloudeation.net/hiddenmile/get/">
-<meta property="og:image" content="https://cloudeation.net/hiddenmile/get/hiddenmile-share.png">
+<meta property="og:image" content="https://cloudeation.net/hiddenmile/get/hiddenmile-share-v2.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hidden Mile app icon and screens with the text: Every mile has a story.">
+<meta property="og:image:alt" content="Hidden Mile app icon and screens with the text: Every mile has a story. App Store and Google Play.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <script>
-// One link for everyone. When the iPhone app is approved, set IOS_LIVE = true.
-var IOS_LIVE = false;
+// One link for everyone: iPhone to the App Store, Android to Google Play.
+var IOS_LIVE = true;
 var IOS_URL = "https://apps.apple.com/app/id6840339325";
 var PLAY_URL = "https://play.google.com/store/apps/details?id=com.rangesh.hiddenmile";
 (function () {
@@ -32,9 +32,7 @@ img.icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:30px;margin:12px 0 4px}
 p{color:#536359;margin:0 0 22px}
 a.btn{display:block;padding:14px;margin:10px 0;border-radius:12px;background:#1F5C3B;color:#fff;text-decoration:none;font-weight:600}
-a.btn.soon{background:#e7eee9;color:#536359;cursor:default}
 a.btn:focus-visible{outline:3px solid #1d2a22;outline-offset:3px}
-#iosnote{display:none;background:#fff7ed;color:#7c4a1d;border-radius:12px;padding:10px 14px;font-size:15px;margin:6px 0 4px}
 .qr{margin:26px auto 8px;width:200px}
 .qr img{width:100%;height:auto}
 small{color:#536359}
@@ -44,15 +42,10 @@ a.more{display:inline-block;margin-top:14px;color:#2E7D52;font-weight:600;text-d
 <img class="icon" src="icon.png" alt="">
 <h1>Hidden Mile</h1>
 <p>Every mile has a story. Waterfalls, viewpoints, parks and history announced on your drive, hands-free.</p>
-<div id="iosnote">Hidden Mile for iPhone is with Apple for review &mdash; check back soon!</div>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.rangesh.hiddenmile">Get it on Google Play</a>
-<a class="btn soon" id="iosbtn" href="https://cloudeation.net/hiddenmile/">App Store &mdash; coming soon</a>
+<a class="btn" id="iosbtn" href="https://apps.apple.com/app/id6840339325">Download on the App Store</a>
 <div class="qr"><img src="qr.svg" alt="QR code for the Hidden Mile download link"></div>
 <small>On a computer? Scan with your phone's camera.</small><br>
 <a class="more" href="../">More about Hidden Mile &rarr;</a>
 </main>
-<script>
-if (IOS_LIVE) { var b = document.getElementById("iosbtn"); b.href = IOS_URL; b.className = "btn"; b.textContent = "Download on the App Store"; }
-else if (window.__hmIOS) { document.getElementById("iosnote").style.display = "block"; }
-</script>
 </body></html>
